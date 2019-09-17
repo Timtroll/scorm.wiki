@@ -1,6 +1,6 @@
 # Table
 
-[JSON таблицы - Table.json](Table.json)
+JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master/lib/Freee/Mock/Table.json)
 ## Структура данных
 ```
 {
