@@ -1,5 +1,5 @@
 # NavTree - Навигационное Дерево
-[JSON дерева - NavTree.json](NavTree.json)
+[JSON дерева - NavTree.json](https://github.com/Timtroll/scorm/blob/master/lib/Freee/Mock/navTree.json)
 
 ## Структура данных
 ```
