@@ -63,7 +63,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 | Ключ | Тип | Описание | Значение по умолчанию |
 |---|---|---|---|
 | key | String | Ключ поля | - |
-| label | String | Расшивровка поля | - |
+| label | String | Расшифровка поля | - |
 | editable | Number | Разрешено редактирование полей колонки | 1 |
 | required | Number | Поля колонки обязательны для заполнения | 0 |
 | show | Number | Показать колонку в таблице | 1 |
@@ -93,6 +93,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 | id | Number | ID строки | - |
 | data | Array | Список ячеек строки | - |
 | data.name | String | Ключ поля | - |
+| data.label | String | Название поля  | - |
 | data.placeholder | String | Текст в placeholder поля  | - |
 | data.mask | RegExp | RegExp для поля | - |
 | data.value | -- | Значение поля | - |
