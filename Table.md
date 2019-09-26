@@ -83,6 +83,22 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
         "type":        "InputNumber",
         "value":       "",
         "selected":    []
+      },{
+        "name":        "fullDebugMode",
+        "label":       "Число",
+        "placeholder": "Number",
+        "mask":        "[0..9\\w ]+",
+        "type":        "InputNumber",
+        "value":       "",
+        "selected":    []
+      },{
+        "name":        "fullDebugMode",
+        "label":       "Число",
+        "placeholder": "Number",
+        "mask":        "[0..9\\w ]+",
+        "type":        "InputNumber",
+        "value":       "",
+        "selected":    []
       }
     ]
   }
