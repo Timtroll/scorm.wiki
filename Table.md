@@ -111,21 +111,17 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 ```
 "body":     [
   {
-    "id":   1011,
-    "data": [
-      {
-        "name":        "fullDebugMode",
-        "label":       "Число",
-        "mask":        "[0..9\\w ]+",
-        "value":       "",
-      },{
-        "name":        "fullDebugMode",
-        "label":       "Число",
-        "mask":        "[0..9\\w ]+",
-        "value":       "",
-      }
-    ]
-    ]
+    "id":         1011,
+    "name":        "fullDebugMode",
+    "label":       "Число",
+    "mask":        "[0..9\\w ]+",
+    "value":       "",
+  },{
+    "id":         1011,
+    "name":        "fullDebugMode",
+    "label":       "Число",
+    "mask":        "[0..9\\w ]+",
+    "value":       "",
   }
 ]
 ```
