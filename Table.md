@@ -134,9 +134,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 "body":     [
   {
     "id":   1011,
-    "data": [
-      ["fullDebugMode", "Число", "[0..9\\w ]+", ""]
-    ]
+    "data": ["fullDebugMode", "Число", "[0..9\\w ]+", ""]
   }
 ]
 ```
