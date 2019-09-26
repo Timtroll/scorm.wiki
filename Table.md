@@ -47,16 +47,53 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 | page.total | Number | Всего элементов | - |
 
 ## HEADER - Шапка таблицы
+### вариант - 1
 ```
 "header":   [
   {
-    "key":         "number",
-    "label":       "Число",
-    "editable":    0,
-    "required":    1,
+    "key":         "name",
+    "label":       "Название",
     "show":        1,
     "inline":      0
-  },
+  },{
+    "key":         "label",
+    "label":       "Расшифровка",
+    "show":        1,
+    "inline":      0
+  },{
+    "key":         "mask",
+    "label":       "Маска",
+    "show":        0,
+    "inline":      0
+  },{
+    "key":         "value",
+    "label":       "Значение",
+    "show":        1,
+    "inline":      0
+  }
+  ***
+},
+```
+### вариант - 2
+```
+"header":   [
+  {
+    "label":       "Название",
+    "show":        1,
+    "inline":      0
+  },{
+    "label":       "Расшифровка",
+    "show":        1,
+    "inline":      0
+  },{
+    "label":       "Маска",
+    "show":        0,
+    "inline":      0
+  },{
+    "label":       "Значение",
+    "show":        1,
+    "inline":      0
+  }
   ***
 },
 ```
@@ -70,6 +107,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 | inline | Number | Разрешено инлайн редактирование колонки (только InputBoolean) | 0 |
 
 ## BODY - Контент таблицы
+### вариант - 1
 ```
 "body":     [
   {
@@ -78,32 +116,31 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
       {
         "name":        "fullDebugMode",
         "label":       "Число",
-        "placeholder": "Number",
         "mask":        "[0..9\\w ]+",
-        "type":        "InputNumber",
         "value":       "",
-        "selected":    []
       },{
         "name":        "fullDebugMode",
         "label":       "Число",
-        "placeholder": "Number",
         "mask":        "[0..9\\w ]+",
-        "type":        "InputNumber",
         "value":       "",
-        "selected":    []
-      },{
-        "name":        "fullDebugMode",
-        "label":       "Число",
-        "placeholder": "Number",
-        "mask":        "[0..9\\w ]+",
-        "type":        "InputNumber",
-        "value":       "",
-        "selected":    []
       }
+    ]
     ]
   }
 ]
 ```
+### вариант - 2
+```
+"body":     [
+  {
+    "id":   1011,
+    "data": [
+      ["fullDebugMode", "Число", "[0..9\\w ]+", ""]
+    ]
+  }
+]
+```
+
 | Ключ | Тип | Описание | Значение по умолчанию |
 |---|---|---|---|
 | id | Number | ID строки | - |
