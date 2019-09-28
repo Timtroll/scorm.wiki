@@ -36,9 +36,18 @@
     }
 ]
 ```
-| Тип | Описание | Значение по умолчанию |
+| Тип | Описание |
 |---|---|---|
-| Number | ID документа | - |
+| InputText | Текстовое поле |
+| InputNumber | Число |
+| inputDateTime | Дата и время |
+| InputTextarea | Текстовая область |
+| InputCKEditor | Текстовый редактор - CKEditor |
+| InputBoolean | Чекбокс |
+| InputRadio | Радио кнопки |
+| InputSelect | Выпадающий список |
+| InputDoubleList | Массив значений |
+| InputCode | Редактор кода |
 
 ## ЗАПРОСЫ
 
