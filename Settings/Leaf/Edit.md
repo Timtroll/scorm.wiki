@@ -2,20 +2,37 @@
 
 ## Структура данных
 ```
-{
+[
   "id": 2,
-  "parent": 1,
-  "name": "fullDebugMode",
-  "label": "режим обновления",
-  "placeholder": "",
-  "editable": 1,
-  "readOnly": 0,
-  "required": 1,
-  "mask": "[0..9\\w ]+",
-  "type":        "InputNumber",
-  "selected": [],
-  "value": ""
-}
+  "data":[
+    {
+      "name": "fullDebugMode",
+      "label": "режим обновления",
+      "placeholder": "",
+      "editable": 1,
+      "readOnly": 0,
+      "required": 1,
+      "mask": "[0..9\\w ]+",
+      "type":        "InputNumber",
+      "selected": [],
+      "value": ""
+    }, {
+      "name": "fullDebugMode",
+      "label": "режим обновления",
+      "placeholder": "",
+      "editable": 1,
+      "readOnly": 0,
+      "required": 1,
+      "mask": "[0..9\\w ]+",
+      "type":        "InputNumber",
+      "selected": [],
+      "value": ""
+    },
+
+    ***
+  ]
+]
+
 ```
 | Ключ | Тип | Описание | Значение по умолчанию |
 |---|---|---|---|
