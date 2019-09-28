@@ -44,7 +44,7 @@
 | readOnly | Number | Название | 0 |
 | required | Number | Название | 0 |
 | mask | String | Маска поля | - |
-| type | String | Тип поля | - |
+| type | String | Тип поля | InputText |
 | selected | Array | Массив данных для списка | - |
 | value | String | Значение поля | - |
 
