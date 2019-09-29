@@ -18,7 +18,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 ## SETTINGS - Настройки таблицы
 ```
 "settings": {
-  "editable":  1,
+  "readOnly":  1,
   "parent":    101,
   "variableType":  0,
   "sort":      {
@@ -35,8 +35,8 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 
 | Ключ | Тип | Описание | Значение по умолчанию |
 |---|---|---|---|
-| editable | Number | Таблица доступна для редактирования | 1 |
-| lib_id | Number | ID Родителя | - |
+| readOnly | Number | Таблица доступна для редактирования | 1 |
+| parent | Number | ID Родителя | - |
 | variableType | Number/String | Название ключа поля, в котором, можно менять тип поля | 0 |
 | sort | Object | Настройки сортировки | - |
 | sort.name | String | Имя поля для сортировки | id |
@@ -74,40 +74,16 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
   ***
 },
 ```
-### вариант - 2
-```
-"header":   [
-  {
-    "label":       "Название",
-    "show":        1,
-    "inline":      0
-  },{
-    "label":       "Расшифровка",
-    "show":        1,
-    "inline":      0
-  },{
-    "label":       "Маска",
-    "show":        0,
-    "inline":      0
-  },{
-    "label":       "Значение",
-    "show":        1,
-    "inline":      0
-  }
-  ***
-},
-```
 | Ключ | Тип | Описание | Значение по умолчанию |
 |---|---|---|---|
 | key | String | Ключ поля | - |
 | label | String | Расшифровка поля | - |
-| editable | Number | Разрешено редактирование полей колонки | 1 |
+| readOnly | Number | Разрешено редактирование полей колонки | 1 |
 | required | Number | Поля колонки обязательны для заполнения | 0 |
 | show | Number | Показать колонку в таблице | 1 |
 | inline | Number | Разрешено инлайн редактирование колонки (только InputBoolean) | 0 |
 
 ## BODY - Контент таблицы
-### вариант - 1
 ```
 "body":     [
   {
@@ -125,15 +101,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
   }
 ]
 ```
-### вариант - 2
-```
-"body":     [
-  {
-    "id":   1011,
-    "data": ["fullDebugMode", "Число", "[0..9\\w ]+", ""]
-  }
-]
-```
+
 
 | Ключ | Тип | Описание | Значение по умолчанию |
 |---|---|---|---|
