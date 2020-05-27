@@ -1,3 +1,34 @@
+## Структура данных
+```
+  {
+    "description":      "some description about file ?1!",
+    "extension":        "svg",
+    "filename":         "bMLryezYQWaEi2z22X4mwC8Gma1L0k7flVWCsMCrYAyzwgAa",
+    "flags":            0,
+    "id":               22,
+    "mime":             "",
+    "order":            0,
+    "path":             "local",
+    "size":             973,
+    "title":            "eye-slash-solid.svg",
+    "type":             ""
+  }
+```
+| Ключ | Тип | Описание | Значение по умолчанию |
+|---|---|---|---|
+| id | Number | ID файла | - |
+| path | String | Расположение файла | NULL |
+| filename | String | Системное имя файла( без разширения ) | '' |
+| extension | String | Расширение файла | '' |
+| title | String | Имя файла до загрузки | - |
+| size | Number | Размер файла в байтах | 0 |
+| type | String | ? | - |
+| mime | String | Маска поля | - |
+| descryption | String | Описание файла | - |
+| order | Number | ? | 0 |
+| flags | Number | ? | - |
+```
+
 ## ЗАПРОСЫ
 
 1. `/upload/` - Загрузить файл, добавить запись в таблицу
