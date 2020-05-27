@@ -76,18 +76,3 @@
   "message":"причина ошибки"
 }
 ```
-
-
-| Ключ | Тип | Описание | Значение по умолчанию |
-|---|---|---|---|
-| id | Number | ID документа | - |
-| parent | Number | ID родителя | `1` |
-| name | String | Системное наименование поля | - |
-| label | String | Расшифровка поля | - |
-| placeholder | String | Плейсхолдер для поля | - |
-| readOnly | Number | Название | 0 |
-| required | Number | Название | 0 |
-| mask | String | Маска поля | - |
-| type | String | Тип поля | InputText |
-| selected | Array | Массив данных для списка | - |
-| value | String | Значение поля | - |
