@@ -16,12 +16,12 @@
 ```
 | Ключ | Тип | Описание | Значение по умолчанию |
 |---|---|---|---|
-| id | Number | ID файла | - |
+| id | Number | ID файла | NOT NULL |
 | path | String | Расположение файла | NULL |
-| filename | String | Системное имя файла( без разширения ) | '' |
-| extension | String | Расширение файла | '' |
+| filename | String | Системное имя файла( без разширения ) | NOT NULL |
+| extension | String | Расширение файла | NOT NULL |
 | title | String | Имя файла до загрузки | - |
-| size | Number | Размер файла в байтах | 0 |
+| size | Number | Размер файла в байтах | - |
 | type | String | ? | - |
 | mime | String | Маска поля | - |
 | descryption | String | Описание файла | - |
