@@ -16,15 +16,14 @@
 ```{status: ok/fail, message:"причина ошибки"}```
 
 2. `/upload/search` - Получить запись о файле по id или по имени файла ( приоритет id)
+
 `{ id: 22 }`
 
 `{ filename: "name" }`
 
 `{
-
       { id: 22 }
       { filename: "name" }
-
 }`
 
 ответ
