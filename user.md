@@ -115,7 +115,9 @@
       "status": "1",
       "password": "password1",
       "avatar": "103",
-      "type": "1"
+      "type": "1",
+      "email": "aaaa@a.ru",
+      "phone": "+12345678901"
     }
 }
 ```
