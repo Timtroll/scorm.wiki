@@ -34,20 +34,21 @@
 ответ:
 ```
 {
-  "data":
-  {
-    "description":      "some description about file ?1!",
-    "extension":        "svg",
-    "filename":         "bMLryezYQWaEi2z22X4mwC8Gma1L0k7flVWCsMCrYAyzwgAa",
-    "flags":            0,
-    "id":               22,
-    "mime":             "",
-    "order":            0,
-    "path":             "local",
-    "size":             973,
-    "title":            "eye-slash-solid.svg",
-    "type":             ""
-  },
+  "data":[
+    {
+      "description":      "some description about file ?1!",
+      "extension":        "svg",
+      "filename":         "bMLryezYQWaEi2z22X4mwC8Gma1L0k7flVWCsMCrYAyzwgAa",
+      "flags":            0,
+      "id":               22,
+      "mime":             "",
+      "order":            0,
+      "path":             "local",
+      "size":             973,
+      "title":            "eye-slash-solid.svg",
+      "type":             ""
+    }
+  ],
   "status":"ok"
 }
 
