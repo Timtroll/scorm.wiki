@@ -73,7 +73,6 @@
 ответ:
 ```
 {
-  "url":              "http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
   "status": "ok"
 }
 
@@ -95,6 +94,7 @@
 ответ:
 ```
 {
+  "url":              "http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
   "status": "ok"
 }
 
