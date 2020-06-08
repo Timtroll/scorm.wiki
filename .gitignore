@@ -1,0 +1,12 @@
+.DS_Store
+
+# Editor directories and files
+.idea
+.vscode
+
+*.ico
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
