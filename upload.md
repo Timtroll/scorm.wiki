@@ -14,8 +14,8 @@
 {
   "id": "123",
   "mime":"image/jpeg",
-  "status": "ok",
-  "url":"http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg"
+  "url":"http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
+  "status": "ok"
 }
 
 {
@@ -114,7 +114,9 @@
 ответ:
 ```
 {
-  "url":              "http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
+  "id": "123",
+  "mime":"image/jpeg",
+  "url":"http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
   "status": "ok"
 }
 
