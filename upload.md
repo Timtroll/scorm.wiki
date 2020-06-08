@@ -13,7 +13,9 @@
 ```
 {
   "id": "123",
-  "status": "ok"
+  "mime":"image/jpeg",
+  "status": "ok",
+  "url":"http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg"
 }
 
 {
@@ -41,12 +43,13 @@
       "filename":         "bMLryezYQWaEi2z22X4mwC8Gma1L0k7flVWCsMCrYAyzwgAa",
       "flags":            0,
       "id":               22,
-      "mime":             "",
+      "mime":             "image/jpeg",
       "order":            0,
       "path":             "local",
       "size":             973,
       "title":            "eye-slash-solid.svg",
-      "type":             ""
+      "type":             "",
+      "url":              "http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg"
     }
   ],
   "status":"ok"
@@ -70,6 +73,7 @@
 ответ:
 ```
 {
+  "url":              "http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
   "status": "ok"
 }
 
