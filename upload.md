@@ -39,16 +39,11 @@
   "data":[
     {
       "description":      "some description about file ?1!",
-      "extension":        "svg",
       "filename":         "bMLryezYQWaEi2z22X4mwC8Gma1L0k7flVWCsMCrYAyzwgAa",
-      "flags":            0,
       "id":               22,
       "mime":             "image/jpeg",
-      "order":            0,
-      "path":             "local",
       "size":             973,
       "title":            "eye-slash-solid.svg",
-      "type":             "",
       "url":              "http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg"
     }
   ],
