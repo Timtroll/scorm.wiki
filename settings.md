@@ -1,42 +1,7 @@
-# inputComponents типы полей, которые используются в системе
+## inputComponents типы полей, которые используются в системе
 
-## Структура данных
-```
-[
-    {
-      value: 'InputText',
-      label: 'Текстовое поле'
-    }, {
-      value: 'InputNumber',
-      label: 'Число'
-    }, {
-      value: 'inputDateTime',
-      label: 'Дата и время'
-    }, {
-      value: 'InputTextarea',
-      label: 'Текстовая область'
-    }, {
-      value: 'InputCKEditor',
-      label: 'Текстовый редактор - CKEditor'
-    }, {
-      value: 'InputBoolean',
-      label: 'Чекбокс'
-    }, {
-      value: 'InputRadio',
-      label: 'Радио кнопки'
-    }, {
-      value: 'InputSelect',
-      label: 'Выпадающий список'
-    }, {
-      value: 'InputDoubleList',
-      label: 'Массив значений'
-    }, {
-      value: 'InputCode',
-      label: 'Редактор кода'
-    }
-]
+1. Типы данных, для отображения на frontend
 
-```
 | Тип | Описание |
 |---|---|
 | InputText | Текстовое поле |
@@ -54,6 +19,8 @@
 
 #### Список полей (POST)
 `/settings/inputs` - типы полей, которые используются в системе
-* запрос - ``
-* ответ - `[{value: 'InputCode', label: 'Редактор кода'},...]`
+* запрос - ```
+```
+* ответ - ```
+[{value: 'InputCode', label: 'Редактор кода'},...]```
 
