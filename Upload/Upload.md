@@ -49,7 +49,7 @@
 
 
 {
-  "status": "fail",
+  "status": "warn",
   "message":"причина ошибки"
 }
 ```
