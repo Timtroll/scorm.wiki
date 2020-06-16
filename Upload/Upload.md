@@ -37,7 +37,6 @@
   "data":[
     {
       "description":      "some description about file ?1!",
-      "filename":         "bMLryezYQWaEi2z22X4mwC8Gma1L0k7flVWCsMCrYAyzwgAa",
       "id":               22,
       "mime":             "image/jpeg",
       "size":             973,
