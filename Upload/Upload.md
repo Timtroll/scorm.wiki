@@ -14,7 +14,7 @@
 {
   "id": "123",
   "mime":"image/jpeg",
-  "url":"http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
+  "url":"http://freee/storage/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
   "status": "ok"
 }
 
@@ -41,7 +41,7 @@
       "mime":             "image/jpeg",
       "size":             973,
       "title":            "eye-slash-solid.svg",
-      "url":              "http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg"
+      "url":              "http://freee/storage/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg"
     }
   ],
   "status":"ok"
@@ -108,7 +108,7 @@
 {
   "id": "123",
   "mime":"image/jpeg",
-  "url":"http://freee/upload/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
+  "url":"http://freee/storage/hRcB2o2LRRp9Ahlikg02XCPDR9sekznFxf3NYwe1OihtuPdd.jpeg",
   "status": "ok"
 }
 
