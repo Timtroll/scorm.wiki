@@ -200,7 +200,62 @@
 | id | int4 | ID фолдера | Только цифры > 0 |
 
 * ответ:
-
 ```
+{
+    "list": {
+        "body": [
+            {
+                "folder": 0,
+                "id": 2,
+                "label": "label2",
+                "mask": "mask",
+                "name": "name2",
+                "parent": 1,
+                "placeholder": "placeholder",
+                "readonly": 0,
+                "required": 0,
+                "selected": "[]",
+                "status": 1,
+                "type": "InputCKEditor",
+                "value": "value"
+            },
+            {
+                "folder": 0,
+                "id": 3,
+                "label": "label3",
+                "mask": "mask",
+                "name": "name3",
+                "parent": 1,
+                "placeholder": "",
+                "readonly": 0,
+                "required": 0,
+                "selected": "[]",
+                "status": 1,
+                "type": "InputText",
+                "value": "value"
+            }
+        ],
+        "settings": {
+            "editable": 1,
+            "massEdit": 0,
+            "page": {
+                "current_page": 1,
+                "per_page": 100,
+                "total": 9
+            },
+            "removable": 1,
+            "sort": {
+                "name": "id",
+                "order": "asc"
+            }
+        }
+    },
+    "status": "ok"
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
 ```
 
