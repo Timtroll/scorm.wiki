@@ -75,27 +75,70 @@
 
 ```
 {
-    "list": [
-        {
-            "folder": 1,        // признак фолдера (0/1)
-            "id": 1,            // id фолдера
-            "keywords": "Ядро", // ключевые слова
-            "label": "Ядро",    // название фолдера
-            "name": "core",     // системное название фолдера
-            "parent": 0         // id родителя (0 - родитель корень)
-        },
-...
-        {
-            "folder": 1,
-            "id": 26,
-            "keywords": "Настройки",
-            "label": "Настройки",
-            "name": "preferences",
-            "parent": 0
+  "status" : "ok",
+  "list" : [
+  {
+    "component": "Settings",
+    "folder": 1,
+    "id": 1,
+    "keywords": "режим обновления список доступных редакторов",
+    "label": "CMS",
+    "opened": 0,
+    "children": [
+      {
+        "component": "",
+        "folder": 0,
+        "id": 101,
+        "keywords": "режим обновления список доступных редакторов",
+        "label": "Ядро",
+        "opened": 0,
+        "children": []
+      },
+      {
+        "component": "",
+        "folder": 0,
+        "id": 102,
+        "keywords": "",
+        "label": "Настройки",
+        "opened": 1,
+        "children": [],
+        "table": {
+          "settings": {},
+          "header": [],
+          "body": []
         }
-    ],
-    "status": "ok"
-}
+      },
+      {
+        "component": "",
+        "folder": 0,
+        "id": 103,
+        "keywords": "",
+        "label": "Страницы сайта",
+        "opened": 0,
+        "children": []
+      }
+    ]
+  },
+  {
+    "component": "Settings",
+    "folder": 1,
+    "id": 3,
+    "keywords": "режим обновления список доступных редакторов",
+    "label": "Scorm",
+    "opened": 0,
+    "children": [
+      {
+        "component": "",
+        "folder": 0,
+        "id": 301,
+        "keywords": "режим обновления список доступных редакторов",
+        "label": "Лекции",
+        "opened": 0,
+        "children": []
+      }
+    ]
+  }
+]};
 ```
 
 #### Method POST `/settings/save_folder` - сохранить группу настроек
