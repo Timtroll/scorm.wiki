@@ -120,7 +120,7 @@
    'name'        : 'name2',
    'label'       : 'label2',
    'placeholder' : 'placeholder',
-   'type'        : get_type(),
+   'type'        : 'InputSelect',
    'mask'        : 'mask',
    'value'       : 'value',
    'selected'    : '[]',
