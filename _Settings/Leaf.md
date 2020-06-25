@@ -112,8 +112,34 @@
 
 #### Добавить / Сохраненить
 `*/save` - список фолдеров/настроек по id парента (id 0 - корневые фолдеры, folder 0 - список детей)
-* запрос - `{ id: 22 }`
-* ответ - `{}`
+запрос:
+```
+{
+   'id'          : 2,
+   'parent'      : 1,
+   'name'        : 'name2',
+   'label'       : 'label2',
+   'placeholder' : 'placeholder',
+   'type'        : get_type(),
+   'mask'        : 'mask',
+   'value'       : 'value',
+   'selected'    : '[]',
+   'readonly'    : 0,
+   'status'      : 1
+}
+```
+ответ:
+```
+{
+  "status": "ok",
+  "id": 22
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
+```
 
 #### Удалить
 `*/delete` - удаление фолдера
