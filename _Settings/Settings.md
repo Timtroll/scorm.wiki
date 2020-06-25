@@ -156,6 +156,15 @@
 * ответ:
 
 ```
+{
+    "id": 1,
+    "status": "ok"
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
 ```
 
 #### Method POST `/settings/add_folder` - создание группы настроек
