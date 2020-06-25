@@ -163,6 +163,15 @@
 * ответ:
 
 ```
+{
+    "id": 13,
+    "status": "ok"
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
 ```
 
 #### Method POST `/settings/get_leafs` - выбираем листья ветки дерева
