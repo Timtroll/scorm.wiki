@@ -192,7 +192,7 @@
 }
 ```
 
-#### Method POST `/discipline/delete` - удалить предмета
+#### Method POST `/discipline/delete` - удалить предмет
 
 * запрос:
 
