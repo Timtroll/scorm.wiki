@@ -374,6 +374,9 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 }
 ```
 
+#### Method POST `/settings/proto_folder` - прототип фолдера настроек
+
+
 #### Method POST `/settings/add` - добавление настройки
 
 * запрос:
@@ -403,6 +406,8 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
   "message": "причина ошибки"
 }
 ```
+
+#### Method POST `/settings/proto_leaf` - прототип настройки
 
 #### Method POST `/settings/edit` - получение данных о настройке
 
