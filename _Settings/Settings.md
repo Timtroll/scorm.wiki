@@ -1,6 +1,6 @@
 ## inputComponents типы полей, которые используются в системе
 
-1. Типы данных, для отображения на frontend
+Типы данных, для отображения на frontend
 
 | Тип | Описание |
 |---|---|
@@ -14,6 +14,191 @@
 | InputSelect | Выпадающий список |
 | InputDoubleList | Массив значений |
 | InputCode | Редактор кода |
+
+
+# NavTree - Навигационное Дерево
+JSON дерева - [NavTree.json](https://github.com/Timtroll/scorm/blob/master/lib/Freee/Mock/navTree.json)
+
+## Структура данных
+```
+[{
+  "folder": 1,
+  "id": 3,
+  "keywords": "режим обновления список",
+  "label": "Scorm",
+  "opened": 1,
+  "children": [
+    {
+      "folder": 0,
+      "id": 301,
+      "keywords": "режим обновления список доступных редакторов",
+      "label": "Лекции",
+      "opened": 0,
+      "children": [],
+      "table": {}
+    }, {
+      "folder": 0,
+      "id": 102,
+      "keywords": "",
+      "label": "Настройки",
+      "opened": 1,
+      "children": [],
+      "table": {
+        "settings": { *** },
+        "header": [ *** ],
+        "body": [ *** ]
+      }
+    },
+  ]}, {
+    "component": "Settings",
+    "folder": 1,
+    "id": 3,
+    "keywords": "",
+    "label": "Scorm",
+    "opened": 0,
+    "children": [
+      {
+        "component": "",
+        "folder": 0,
+        "id": 301,
+        "keywords": "а",
+        "label": "Лекции",
+        "opened": 0,
+        "children": []
+      }
+    ]
+  }
+  ***
+]
+```
+| Ключ | Тип | Описание | Значение по умолчанию |
+|---|---|---|---|
+| id | Number | ID документа | - |
+| folder | Boolean | 1 - Имеет дочерние элеиенты, 0 - нет | `1` |
+| keywords | String | Ключевые слова | - |
+| label | String | Название | - |
+| opened | Boolean | Активный (открытый) элемент дерева. Все родители также должны иметь `"opened": 1` | `0` |
+| children | Array | Массив дочерних элементов c аналогичной структурой | `[]` |
+| table | Object | Таблица активного элемента смотри - [json](Table.json) и [Описание](Table.md) | `{}` |
+
+
+# Table
+
+JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master/lib/Freee/Mock/Table.json)
+## Структура данных
+```
+{
+  "settings": {},
+  "header":   [],
+  "body":     []
+}
+```
+| Ключ | Тип | Описание |
+|---|---|---|
+| settings | Object | Настройки таблицы |
+| header | Array | Шапка таблицы |
+| body | Array | Содержимое таблицы |
+
+## SETTINGS - Настройки таблицы
+```
+"settings": {
+  "readOnly":  1,
+  "parent":    101,
+  "variableType":  0,
+  "sort":      {
+    "name":  "id",
+    "order": "asc"
+  },
+  "page":      {
+    "current_page": 2,
+    "per_page":     15,
+    "total":        50
+  }
+},
+```
+
+| Ключ | Тип | Описание | Значение по умолчанию |
+|---|---|---|---|
+| readOnly | Number | Таблица доступна для редактирования | 1 |
+| parent | Number | ID Родителя | - |
+| variableType | Number/String | Название ключа поля, в котором, можно менять тип поля | 0 |
+| sort | Object | Настройки сортировки | - |
+| sort.name | String | Имя поля для сортировки | id |
+| sort.order | String | Направление сортировки `asc`, `desc` | asc |
+| page | Object | Настройки пагинации | - |
+| page.current_page | Number | Текущая страница | - |
+| page.per_page | Number | Количество элементов на странице | - |
+| page.total | Number | Всего элементов | - |
+
+## HEADER - Шапка таблицы
+### вариант - 1
+```
+"header":   [
+  {
+    "key":         "name",
+    "label":       "Название",
+    "show":        1,
+    "inline":      0
+  },{
+    "key":         "label",
+    "label":       "Расшифровка",
+    "show":        1,
+    "inline":      0
+  },{
+    "key":         "mask",
+    "label":       "Маска",
+    "show":        0,
+    "inline":      0
+  },{
+    "key":         "value",
+    "label":       "Значение",
+    "show":        1,
+    "inline":      0
+  }
+  ***
+},
+```
+| Ключ | Тип | Описание | Значение по умолчанию |
+|---|---|---|---|
+| key | String | Ключ поля | - |
+| label | String | Расшифровка поля | - |
+| readOnly | Number | Разрешено редактирование полей колонки | 1 |
+| required | Number | Поля колонки обязательны для заполнения | 0 |
+| show | Number | Показать колонку в таблице | 1 |
+| inline | Number | Разрешено инлайн редактирование колонки (только InputBoolean) | 0 |
+
+## BODY - Контент таблицы
+```
+"body":     [
+  {
+    "id":         1011,
+    "name":        "fullDebugMode",
+    "label":       "Число",
+    "mask":        "[0..9\\w ]+",
+    "value":       "",
+  },{
+    "id":         1011,
+    "name":        "fullDebugMode",
+    "label":       "Число",
+    "mask":        "[0..9\\w ]+",
+    "value":       "",
+  }
+]
+```
+
+| Ключ | Тип | Описание | Значение по умолчанию |
+|---|---|---|---|
+| id | Number | ID строки | - |
+| data | Array | Список ячеек строки | - |
+| data.name | String | Ключ поля | - |
+| data.label | String | Название поля  | - |
+| data.placeholder | String | Текст в placeholder поля  | - |
+| data.mask | RegExp | RegExp для поля | - |
+| data.value | -- | Значение поля | - |
+| data.type | String | Тип поля учитывается если `header.variable = 1` | InputText |
+| data.selected | Array | Список значений для поля (только InputSelect). Имеет больший приоритет, чем `header.selected` | - |
+
+
 
 ## ЗАПРОСЫ
 
@@ -343,3 +528,43 @@
   "message":"причина ошибки"
 }
 ```
+
+
+
+
+
+#### Прототип фолдера
+`*/proto_folder` - прототип для добавления строки (все поля)
+* запрос - `{ parent: 22 }`
+* ответ - `{}`
+
+#### Список полей
+`*/edit_tab` - список полей для фолдера
+* запрос - `{ id: 22 }`
+* ответ - `{}`
+
+#### Список фолдеров
+`*/get_list` - список фолдеров/настроек по id парента (id 0 - корневые фолдеры, folder 0 - список детей)
+* запрос - `{ id: 22 }`
+* ответ - `{}`
+
+
+#### Добавить / Сохраненить
+`*/save_tab` - добавление/сохранение фолдера
+
+* запрос - `{ id: 22 }`
+* ответ - `{status: ok/fail, message:"причина ошибки"}`
+
+#### Удалить
+`*/delete_tab` - удаление фолдера
+* запрос - `{ id: 22 }`
+* ответ - `{status: ok/fail, message:"причина ошибки"}`
+
+#### Прототип листа
+*/proto_leaf - прототип для добавлениястроки (все поля)
+
+    запрос - { parent: 22 }
+    ответ - {}
+
+
+
