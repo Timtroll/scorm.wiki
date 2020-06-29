@@ -81,6 +81,54 @@ JSON дерева - [NavTree.json](https://github.com/Timtroll/scorm/blob/master
 | children | Array | Массив дочерних элементов c аналогичной структурой | `[]` |
 | table | Object | Таблица активного элемента смотри - [json](Table.json) и [Описание](Table.md) | `{}` |
 
+# Setting Right Panel - Редактирование / создание элементов
+
+## Структура данных
+```
+[
+  "id": 2,
+  "data":[
+    {
+      "name": "fullDebugMode",
+      "label": "режим обновления",
+      "placeholder": "",
+      "readOnly": 0,
+      "required": 1,
+      "mask": "[0..9\\w ]+",
+      "type":        "InputNumber",
+      "selected": [],
+      "value": ""
+    }, {
+      "name": "fullDebugMode",
+      "label": "режим обновления",
+      "placeholder": "",
+      "readOnly": 0,
+      "required": 1,
+      "mask": "[0..9\\w ]+",
+      "type":        "InputNumber",
+      "selected": [],
+      "value": ""
+    },
+
+    ***
+  ]
+]
+
+```
+| Ключ | Тип | Описание | Значение по умолчанию |
+|---|---|---|---|
+| id | Number | ID документа | - |
+| parent | Number | ID родителя | `1` |
+| name | String | Системное наименование поля | - |
+| label | String | Расшифровка поля | - |
+| placeholder | String | Плейсхолдер для поля | - |
+| readOnly | Number | Название | 0 |
+| required | Number | Название | 0 |
+| mask | String | Маска поля | - |
+| type | String | Тип поля | InputText |
+| selected | Array | Массив данных для списка | - |
+| value | String | Значение поля | - |
+
 
 # Table
 
@@ -565,6 +613,93 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 
     запрос - { parent: 22 }
     ответ - {}
+
+
+1. `*/*_get` - Получить таблицу
+запрос
+`{ id: 99, parent: 22 }`
+
+ответ (описание выше)
+
+2. `*/*_get_proto` - Получить прототип строки
+`{ parent: 22 }`
+
+ответ
+```
+{
+  "name":        "fullDebugMode",
+  "label":       "Число",
+  "placeholder": "Number",
+  "mask":        "[0..9\\w ]+",
+  "type":        "InputNumber",
+  "value":       "",
+  "selected":    []
+}
+```
+
+3. `*/*_add` - Добавить строку таблицы
+запрос:
+```{
+  "parent":       22,
+  "name":        "fullDebugMode",
+  "label":       "Число",
+  "placeholder": "Number",
+  "mask":        "[0..9\\w ]+",
+  "type":        "InputNumber",
+  "value":       "",
+  "selected":    []
+}
+```
+ответ
+```{status: ok/fail, message:"причина ошибки"}```
+
+4. `*/*_save` - Сохранить строку таблицы
+запрос:
+```{
+  "id":          999,
+  "parent":       22,
+  "name":        "fullDebugMode",
+  "label":       "Число",
+  "placeholder": "Number",
+  "mask":        "[0..9\\w ]+",
+  "type":        "InputNumber",
+  "value":       "",
+  "selected":    []
+}
+```
+ответ
+```{status: ok/fail, message:"причина ошибки"}```
+
+
+5. `*/*_save_mass` - Сохранить значение поля у нескольких строк таблицы
+запрос:
+```
+[
+  {
+    "id":          999,
+    "parent":       22,
+    "name":        "fullDebugMode" - поле, которое изменено (может быть несколько полей)
+  },
+  {
+    "id":          888,
+    "parent":       22,
+    "name":        "fullDebugMode" - поле, которое изменено (может быть несколько полей)
+  }
+]
+```
+ответ
+```{status: ok/fail, message:"причина ошибки"}```
+
+6. `*/*_delete` - Удалить строку таблицы
+запрос:
+```{
+  "id":          999,
+  "parent":       22
+}
+```
+ответ
+```{status: ok/fail, message:"причина ошибки"}```
+
 
 
 
