@@ -191,74 +191,6 @@
 }
 ```
 
-#### Method POST `/settings/get_leafs` - выбираем листья ветки дерева
-
-* запрос:
-
-| Поле | Тип | Описание | Значение |
-|---|---|---|---|
-| id | int4 | ID фолдера | Только цифры > 0 |
-
-* ответ:
-```
-{
-    "list": {
-        "body": [
-            {
-                "folder": 0,
-                "id": 2,
-                "label": "label2",
-                "mask": "mask",
-                "name": "name2",
-                "parent": 1,
-                "placeholder": "placeholder",
-                "readonly": 0,
-                "required": 0,
-                "selected": "[]",
-                "status": 1,
-                "type": "InputCKEditor",
-                "value": "value"
-            },
-            {
-                "folder": 0,
-                "id": 3,
-                "label": "label3",
-                "mask": "mask",
-                "name": "name3",
-                "parent": 1,
-                "placeholder": "",
-                "readonly": 0,
-                "required": 0,
-                "selected": "[]",
-                "status": 1,
-                "type": "InputText",
-                "value": "value"
-            }
-        ],
-        "settings": {
-            "editable": 1,
-            "massEdit": 0,
-            "page": {
-                "current_page": 1,
-                "per_page": 100,
-                "total": 9
-            },
-            "removable": 1,
-            "sort": {
-                "name": "id",
-                "order": "asc"
-            }
-        }
-    },
-    "status": "ok"
-}
-
-{
-  "status": "fail",
-  "message":"причина ошибки"
-}
-```
-
 #### Method POST `/settings/add` - добавление настройки
 
 * запрос:
@@ -266,14 +198,14 @@
 | Поле | Тип | Описание | Значение |
 |---|---|---|---|
 | parent | int4 | ID родителя (фолдера) | Только цифры > 0 |
-| placeholder | text | Текст-подсказка  (не касается фолдеров) | Буквы, цифры, знаки препинания и т.п.  |
-| type | varchar | Тип поля согласно inputComponents (не касается фолдеров) | Только латинские буквы |
+| placeholder | text | Текст-подсказка | Буквы, цифры, знаки препинания и т.п.  |
+| type | varchar | Тип поля согласно inputComponents | Только латинские буквы |
 | mask | varchar | Маска прав доступа | Битовая маска > 0 |
 | value | varchar | Значение поля или массив массивов для InputDoubleList| Буквы, цифры, знаки препинания и т.п. |
 | selected | varchar | Массив значений для InputSelect  | Буквы, цифры, знаки препинания и т.п. |
-| required | int4 | Признак - обязательность поля (не касается фолдеров) | 1 или 0 |
+| required | int4 | Признак - обязательность поля | 1 или 0 |
 | readonly | int4 | Признак - только для чтения (для фронтэнда) | 1 или 0 |
-| folder | int4 | Признак фолдера (1 - фолдер, 0 - листочек) | 1 или 0 |
+| folder | int4 | Признак фолдера | 0 для настройки |
 | status | int4 | Статус поля (1 - включено, 0 - выключено) | 1 или 0 |
 | name | varchar | Название поля | Только латинские буквы и цифры |
 | label | varchar | Описание поля для отображения | Буквы, цифры, знаки препинания и т.п. |
@@ -290,3 +222,176 @@
 }
 ```
 
+#### Method POST `/settings/edit` - получение данных о настройке
+
+* запрос:
+
+| Поле | Тип | Описание | Значение |
+|---|---|---|---|
+| id | int4 | ID настройки или фолдера | Только цифры > 0 |
+
+* ответ:
+```
+{
+    "folder": 0,
+    "id": 2,
+    "label": "label2",
+    "mask": "mask",
+    "name": "name2",
+    "parent": 1,
+    "placeholder": "placeholder",
+    "readonly": 0,
+    "required": 0,
+    "selected": "[]",
+    "status": 1,
+    "type": "InputCKEditor",
+    "value": "value"
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
+```
+
+#### Method POST `/settings/save` - сохранение настройки
+
+* запрос:
+
+| Поле | Тип | Описание | Значение |
+|---|---|---|---|
+| id | int4 | ID настройки | Только цифры > 0 |
+| parent | int4 | ID родителя (фолдера) | Только цифры > 0 |
+| placeholder | text | Текст-подсказка | Буквы, цифры, знаки препинания и т.п.  |
+| type | varchar | Тип поля согласно inputComponents | Только латинские буквы |
+| mask | varchar | Маска прав доступа | Битовая маска > 0 |
+| value | varchar | Значение поля или массив массивов для InputDoubleList| Буквы, цифры, знаки препинания и т.п. |
+| selected | varchar | Массив значений для InputSelect  | Буквы, цифры, знаки препинания и т.п. |
+| required | int4 | Признак - обязательность поля | 1 или 0 |
+| readonly | int4 | Признак - только для чтения (для фронтэнда) | 1 или 0 |
+| folder | int4 | Признак фолдера | 0 для настройки |
+| status | int4 | Статус поля (1 - включено, 0 - выключено) | 1 или 0 |
+| name | varchar | Название поля | Только латинские буквы и цифры |
+| label | varchar | Описание поля для отображения | Буквы, цифры, знаки препинания и т.п. |
+
+* ответ:
+```
+{
+  "status": "ok",
+  "id": "22"
+}
+{
+  "status": "fail",
+  "message": "причина ошибки"
+}
+```
+
+#### Method POST `/settings/get_leafs` - выбираем листья ветки дерева
+
+* запрос:
+
+| Поле | Тип | Описание | Значение |
+|---|---|---|---|
+| id | int4 | ID фолдера | Только цифры > 0 |
+
+* ответ:
+```
+{
+"list": {
+  "settings": {
+    "readonly": 1,
+    "parent": 10,
+    "variableType": 0,
+    "massEdit": 1,
+    "sort": {
+      "name": "id",
+      "order": "asc"
+    },
+    "page": {
+      "current_page": 1,
+      "per_page": 10,
+      "total": 12
+    }
+  },
+  "header": [
+    {
+      "key": "number",
+      "label": "Число",
+      "readonly": 0,
+      "required": 1,
+      "show": 1,
+      "inline": 0
+    }
+  ],
+  "body": [
+    {
+      "id": 103,
+      "data": [
+          {
+           "name": "list",
+           "label": "Массив значений",
+           "placeholder": "list",
+           "mask": "",
+           "type": "InputDoubleList",
+           "typeVariable" : 1,
+           "value": [["1", "Пн"], ["2", "Вт"], ["3", "Ср"]],
+           "selected": []
+         }
+       ]
+     }
+   ]
+ },
+"status": "ok"
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
+```
+
+#### Method POST `/settings/toggle` - включение/отключение поля в строке настройки
+
+* запрос:
+
+| Поле | Тип | Описание | Значение |
+|---|---|---|---|
+| id | int4 | ID настройки или фолдера | Только цифры > 0 |
+| fieldname | varchar | Название поля | required или readonly или status |
+| value | int4 | Новое значение поля | 1 или 0 |
+
+* ответ:
+
+```
+{
+  "status": "ok",
+  "id": 22
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
+```
+
+#### Method POST `/settings/delete` - удаление настройки или фолдера
+
+* запрос:
+
+| Поле | Тип | Описание | Значение |
+|---|---|---|---|
+| id | int4 | ID настройки или фолдера | Только цифры > 0 |
+
+* ответ:
+
+```
+{
+  "status": "ok",
+  "id": 22
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
+```
