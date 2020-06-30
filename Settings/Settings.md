@@ -374,9 +374,6 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 }
 ```
 
-#### Method POST `/settings/proto_folder` - прототип фолдера настроек
-
-
 #### Method POST `/settings/add` - добавление настройки
 
 * запрос:
@@ -406,8 +403,6 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
   "message": "причина ошибки"
 }
 ```
-
-#### Method POST `/settings/proto_leaf` - прототип настройки
 
 #### Method POST `/settings/edit` - получение данных о настройке
 
@@ -582,15 +577,6 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 }
 ```
 
-
-
-
-
-#### Прототип фолдера
-`*/proto_folder` - прототип для добавления строки (все поля)
-* запрос - `{ parent: 22 }`
-* ответ - `{}`
-
 #### Список полей
 `*/edit_tab` - список полей для фолдера
 * запрос - `{ id: 22 }`
@@ -613,36 +599,14 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 * запрос - `{ id: 22 }`
 * ответ - `{status: ok/fail, message:"причина ошибки"}`
 
-#### Прототип листа
-*/proto_leaf - прототип для добавлениястроки (все поля)
-
-    запрос - { parent: 22 }
-    ответ - {}
-
-
 1. `*/*_get` - Получить таблицу
 запрос
 `{ id: 99, parent: 22 }`
 
 ответ (описание выше)
 
-2. `*/*_get_proto` - Получить прототип строки
-`{ parent: 22 }`
 
-ответ
-```
-{
-  "name":        "fullDebugMode",
-  "label":       "Число",
-  "placeholder": "Number",
-  "mask":        "[0..9\\w ]+",
-  "type":        "InputNumber",
-  "value":       "",
-  "selected":    []
-}
-```
-
-3. `*/*_add` - Добавить строку таблицы
+2. `*/*_add` - Добавить строку таблицы
 запрос:
 ```{
   "parent":       22,
@@ -658,7 +622,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 ответ
 ```{status: ok/fail, message:"причина ошибки"}```
 
-4. `*/*_save` - Сохранить строку таблицы
+3. `*/*_save` - Сохранить строку таблицы
 запрос:
 ```{
   "id":          999,
@@ -676,7 +640,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 ```{status: ok/fail, message:"причина ошибки"}```
 
 
-5. `*/*_save_mass` - Сохранить значение поля у нескольких строк таблицы
+4. `*/*_save_mass` - Сохранить значение поля у нескольких строк таблицы
 запрос:
 ```
 [
@@ -695,7 +659,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 ответ
 ```{status: ok/fail, message:"причина ошибки"}```
 
-6. `*/*_delete` - Удалить строку таблицы
+5. `*/*_delete` - Удалить строку таблицы
 запрос:
 ```{
   "id":          999,
