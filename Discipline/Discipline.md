@@ -19,21 +19,14 @@
         "folder": 1,
         "id": 1,
         "label": "Предмет 1",
-        "desciption": "Краткое описание",
+        "description": "Краткое описание",
         "content": "Полное описание",
         "keywords": "ключевые слова",
-        "link": "как должен выглядеть url",
+        "url": "как должен выглядеть url",
         "seo": "дополнительное поле для seo",
-        "mask": "",
         "name": "discipline",
         "parent": 0,
-        "placeholder": "",
-        "readonly": 0,
-        "required": 0,
-        "selected": "",
-        "status": 1,
         "type": "",
-        "value": ""
         "status": "ok"
     },
     ...
@@ -41,23 +34,16 @@
         "folder": 1,
         "id": 1,
         "label": "Предмет 2",
-        "desciption": "Краткое описание",
+        "description": "Краткое описание",
         "content": "Полное описание",
         "keywords": "ключевые слова",
-        "link": "как должен выглядеть url",
+        "url": "как должен выглядеть url",
         "seo": "дополнительное поле для seo",
-        "mask": "",
-        "name": "discipline1",
+        "name": "discipline",
         "parent": 0,
-        "placeholder": "",
-        "readonly": 0,
-        "required": 0,
-        "selected": "",
-        "status": 1,
         "type": "",
-        "value": ""
         "status": "ok"
-    }
+    },
 ]
 
 {
@@ -81,22 +67,15 @@
     "data": {
         "folder": 1,
         "id": 1,
-        "label": "Предмет",
-        "desciption": "Краткое описание",
+        "label": "Предмет 2",
+        "description": "Краткое описание",
         "content": "Полное описание",
         "keywords": "ключевые слова",
-        "link": "как должен выглядеть url",
+        "url": "как должен выглядеть url",
         "seo": "дополнительное поле для seo",
-        "mask": "",
         "name": "discipline",
         "parent": 0,
-        "placeholder": "",
-        "readonly": 0,
-        "required": 0,
-        "selected": "",
-        "status": 1,
         "type": "",
-        "value": ""
     },
     "status": "ok"
 }
