@@ -428,8 +428,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
   "message": "причина ошибки"
 }
 ```
-
-#### Method POST `/settings/edit` - получение данных о настройке
+#### Method POST `/settings/proto_leaf` - получение прототипа настройки
 
 * запрос:
 
@@ -439,20 +438,79 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 
 * ответ:
 ```
-{
-    "folder": 0,
-    "id": 2,
-    "label": "label2",
-    "mask": "mask",
-    "name": "name2",
-    "parent": 1,
-    "placeholder": "placeholder",
-    "readonly": 0,
-    "required": 0,
-    "selected": "[]",
-    "status": 1,
-    "type": "InputCKEditor",
-    "value": "value"
+{"data": 
+    {
+        "parent": 1,
+        "folder": 0,
+        "tabs": [
+            {
+                "label: "Основные",
+                "fields: [
+                    {"label": ""},
+                    {"name": ""},
+                    {"placeholder": ""},
+                    {"selected": []},
+                    {"type": "InputText"},
+                    {"value": ""}
+                ],
+            },
+            {
+                "label: "Дополнительно",
+                "fields: [
+                    {"mask": ""},
+                    {"readonly": 0},
+                    {"required": 0},
+                    {"placeholder": ""},
+                    {"status": 1}
+                ]
+            }
+        ]
+    }
+    ":status": "ok"
+}
+```
+
+#### Method POST `/settings/edit` - получение данных о настройке
+
+* запрос:
+
+| Поле | Тип | Описание | Значение |
+|---|---|---|---|
+| id | int4 | ID настройки или фолдера | Только цифры > 0 |
+
+
+* ответ:
+```
+{"data": 
+    {
+        "id": 2,
+        "parent": 1,
+        "folder": 0,
+        "tabs": [
+            {
+                "label: "Основные",
+                "fields: [
+                    {"label": "label2"},
+                    {"name": "name2"},
+                    {"placeholder": "placeholder"},
+                    {"selected": []},
+                    {"type": "InputCKEditor"},
+                    {"value": "value"}
+                ],
+            },
+            {
+                "label: "Дополнительно",
+                "fields: [
+                    {"mask": "mask"},
+                    {"readonly": 0},
+                    {"required": 0},
+                    {"placeholder": "placeholder"},
+                    {"status": 1}
+                ]
+            }
+        ]
+    }
+    ":status": "ok"
 }
 
 {
@@ -505,9 +563,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 {
 "list": {
   "settings": {
-    "readonly": 1,
-    "parent": 10,
-    "variableType": 0,
+    "editable": 1,
     "massEdit": 1,
     "sort": {
       "name": "id",
@@ -519,32 +575,24 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
       "total": 12
     }
   },
-  "header": [
-    {
-      "key": "number",
-      "label": "Число",
-      "readonly": 0,
-      "required": 1,
-      "show": 1,
-      "inline": 0
-    }
-  ],
   "body": [
-    {
-      "id": 103,
-      "data": [
-          {
-           "name": "list",
-           "label": "Массив значений",
-           "placeholder": "list",
-           "mask": "",
-           "type": "InputDoubleList",
-           "typeVariable" : 1,
-           "value": [["1", "Пн"], ["2", "Вт"], ["3", "Ср"]],
-           "selected": []
-         }
-       ]
-     }
+        ***
+      {
+        "folder": 0
+        "id": 2
+        "label": "Социальные сети"
+        "mask": ""
+        "name": "socials"
+        "parent": 1
+        "placeholder": ""
+        "readonly": 0
+        "required": 1
+        "selected": "[]"
+        "status": 1
+        "type": "InputDoubleList"
+        "value": "[["1","ВКонтакте"],["2","Facebook"],["3","Google"],["4","Yandex"],["5","Twitter"]]"
+     },
+       ***
    ]
  },
 "status": "ok"
@@ -623,77 +671,6 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 `*/delete_tab` - удаление фолдера
 * запрос - `{ id: 22 }`
 * ответ - `{status: ok/fail, message:"причина ошибки"}`
-
-1. `*/*_get` - Получить таблицу
-запрос
-`{ id: 99, parent: 22 }`
-
-ответ (описание выше)
-
-
-2. `*/*_add` - Добавить строку таблицы
-запрос:
-```{
-  "parent":       22,
-  "name":        "fullDebugMode",
-  "label":       "Число",
-  "placeholder": "Number",
-  "mask":        "[0..9\\w ]+",
-  "type":        "InputNumber",
-  "value":       "",
-  "selected":    []
-}
-```
-ответ
-```{status: ok/fail, message:"причина ошибки"}```
-
-3. `*/*_save` - Сохранить строку таблицы
-запрос:
-```{
-  "id":          999,
-  "parent":       22,
-  "name":        "fullDebugMode",
-  "label":       "Число",
-  "placeholder": "Number",
-  "mask":        "[0..9\\w ]+",
-  "type":        "InputNumber",
-  "value":       "",
-  "selected":    []
-}
-```
-ответ
-```{status: ok/fail, message:"причина ошибки"}```
-
-
-4. `*/*_save_mass` - Сохранить значение поля у нескольких строк таблицы
-запрос:
-```
-[
-  {
-    "id":          999,
-    "parent":       22,
-    "name":        "fullDebugMode" - поле, которое изменено (может быть несколько полей)
-  },
-  {
-    "id":          888,
-    "parent":       22,
-    "name":        "fullDebugMode" - поле, которое изменено (может быть несколько полей)
-  }
-]
-```
-ответ
-```{status: ok/fail, message:"причина ошибки"}```
-
-5. `*/*_delete` - Удалить строку таблицы
-запрос:
-```{
-  "id":          999,
-  "parent":       22
-}
-```
-ответ
-```{status: ok/fail, message:"причина ошибки"}```
-
 
 
 
