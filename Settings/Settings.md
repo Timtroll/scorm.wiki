@@ -9,12 +9,14 @@
 | inputDateTime | Дата и время |
 | InputTextarea | Текстовая область |
 | InputCKEditor | Текстовый редактор - CKEditor |
+| InputTinyMCE | Текстовый редактор - TinyMCE |
+| InputEditorJs | Текстовый редактор - EditorJs |
 | InputBoolean | Чекбокс |
 | InputRadio | Радио кнопки |
 | InputSelect | Выпадающий список |
 | InputDoubleList | Массив значений |
 | InputCode | Редактор кода |
-
+| InputFile | Загрузка файлов |
 
 # NavTree - Навигационное Дерево
 JSON дерева - [NavTree.json](https://github.com/Timtroll/scorm/blob/master/lib/Freee/Mock/navTree.json)
@@ -70,6 +72,8 @@ JSON дерева - [NavTree.json](https://github.com/Timtroll/scorm/blob/master
   }
   ***
 ]
+
+
 ```
 | Ключ | Тип | Описание | Значение по умолчанию |
 |---|---|---|---|
@@ -259,25 +263,23 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 "status" : "ok",
 "list" : [
     {
-     "component": "Settings",
-     "folder": 1,
-     "id": 3,
-     "keywords": "режим обновления доступных редакторов",
-     "label": "Scorm",
-     "opened": 0,
-     "children": [
-       {
-         "component": "",
-         "folder": 0,
-         "id": 301,
-         "keywords": "режим обновления доступных редакторов",
-         "label": "Лекции",
-         "opened": 0,
-         "children": []
-       }
-     ]
-   }
- ]
+    "folder": 1,
+    "id": 3,
+    "parent": 0,
+    "keywords": "режим обновления доступных редакторов",
+    "label": "Scorm",
+    "name": "scorm",
+    "children": [
+        {
+        "folder": 1,
+        "id": 301,
+        "parent": 3,
+        "keywords": "режим обновления доступных редакторов",
+        "label": "Лекции",
+        "name": "lections",
+        "children": []
+        }]
+    }]
 }
 
 {
@@ -313,6 +315,29 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
         "status": 1,
         "type": "",
         "value": ""
+    },
+    "status": "ok"
+}
+
+{
+  "status": "fail",
+  "message":"причина ошибки"
+}
+```
+
+#### Method POST `/settings/proto_folder` - прототип для создания группы настроек
+
+*  запрос - параметры не требуются
+* ответ:
+
+```
+{
+    "data": {
+        "folder": 0,
+        "label": "",
+        "name": "",
+        "parent": 0,
+        "status": 1
     },
     "status": "ok"
 }
