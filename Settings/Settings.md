@@ -550,13 +550,13 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
 }
 ```
 
-#### Method POST `/settings/get_leafs` - выбираем листья ветки дерева
+#### Method POST `/settings/get_leafs` - выбираем листья ветки дерева ( при 0 корневые записи )
 
 * запрос:
 
 | Поле | Тип | Описание | Значение |
 |---|---|---|---|
-| id | int4 | ID фолдера | Только цифры > 0 |
+| id | int4 | ID фолдера | Только цифры >= 0 |
 
 * ответ:
 ```
