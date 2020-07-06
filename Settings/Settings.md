@@ -565,6 +565,7 @@ JSON таблицы - [Table.json](https://github.com/Timtroll/scorm/blob/master
   "settings": {
     "editable": 1,
     "massEdit": 1,
+    "removable": 1,
     "sort": {
       "name": "id",
       "order": "asc"
