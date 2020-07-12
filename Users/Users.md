@@ -303,15 +303,15 @@
       "tabs":[
          {
             "fields":[
-               {"name":""},
-               {"patronymic":""},
-               {"surname":""},
-               {"birthday":""},
+               {"name":"Nmae"},
+               {"patronymic":"Pat"},
+               {"surname":"Sur"},
+               {"birthday":"1231233"},
                {"avatar":""},
                {"country":""},
                {"place":""},
                {"status":""},
-               {"timezone":""},
+               {"timezone":"-3"},
                {"type":""}
             ],
             "label":"Основные"
@@ -334,7 +334,7 @@
          },
          {
             "fields":[
-               {"groups":[]}
+               {"groups":[1,23,56]}
             ],
             "label":"Группы"
          }
