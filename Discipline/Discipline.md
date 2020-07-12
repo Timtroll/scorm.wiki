@@ -14,7 +14,12 @@
 * ответ:
 
 ```
-[
+{
+  "label":  "Предметы",
+  "add":    1,
+  "edit":   1,
+  "remove": 1,
+  "list":   [
     {
         "folder": 1,
         "id": 1,
@@ -46,7 +51,8 @@
         "status": "ok",
         "attachment": [345,577,643]
     },
-]
+  ]
+}
 
 {
   "status": "fail",
@@ -65,23 +71,36 @@
 * ответ:
 
 ```
-{
-    "data": {
-        "folder": 1,
-        "id": 1,
-        "label": "Предмет 1",
-        "description": "Краткое описание",
-        "content": "Полное описание",
-        "keywords": "ключевые слова",
-        "url": "как должен выглядеть url",
-        "seo": "дополнительное поле для seo",
-        "route": "/discipline",
+{"data": 
+    {
+        "id": 2,
         "parent": 0,
-        "type": "",
-        "status": "ok",
-        "attachment": [345,577,643]
-    },
-    "status": "ok"
+        "folder": 1,
+        "tabs": [
+            {
+                "label: "Основные",
+                "fields: [
+                    {"label": "Предмет 1"},
+                    {"description": "Краткое описание"},
+                    {"keywords": "ключевые слова"},
+                    {"url": "как должен выглядеть url"},
+                    {"seo": "дополнительное поле для seo"},
+                    {"route": "/discipline"},
+                    {"type": ""},
+                    {"status": 1},
+
+                ],
+            },
+            {
+                "label: "Контент",
+                "fields: [
+                    {"content": "Полное описание"},
+                    {"attachment": [345,577,643]}
+                ]
+            }
+        ]
+    }
+    ":status": "ok"
 }
 
 {
