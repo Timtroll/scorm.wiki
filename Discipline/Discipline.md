@@ -19,7 +19,7 @@
   "add":    1,
   "edit":   1,
   "remove": 1,
-  "childRoute": "/theme",
+  "childRoute": "/theme", // роут для получения детей
   "list":   [
     {
         "folder": 1,
@@ -30,7 +30,7 @@
         "keywords": "ключевые слова",
         "url": "как должен выглядеть url",
         "seo": "дополнительное поле для seo",
-        "route": "/discipline",
+        "route": "/discipline", // роут для работы с элементами
         "parent": 0,
         "type": "",
         "status": "ok",
