@@ -19,6 +19,7 @@
   "add":    1,
   "edit":   1,
   "remove": 1,
+  "childRoute": "/theme",
   "list":   [
     {
         "folder": 1,
