@@ -17,9 +17,12 @@
 {
   "label":  "Предметы",
   "add":    1,
-  "edit":   1,
-  "remove": 1,
-  "childRoute": "/theme", // роут для получения детей
+  "child":  {
+    "add":    1,
+    "edit":   1,
+    "remove": 1,  
+    "route":  "/theme", // роут для получения детей
+  },
   "list":   [
     {
         "folder": 1,
