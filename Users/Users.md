@@ -198,24 +198,16 @@
 {
    "list":{
       "body":[
-        {
-            "surname": "Фамилия",
-            "name": "Имя",
-            "patronymic": "Отчество",
-            "place": "Луна",
-            "country": "Киргизия",
-            "timezone": "+3",
-            "birthday": "01.01.2020",
-            "password": "",
-            "avatar": 1234,
-            "type": 1,
-            "email": "email@mail.ru",
-            "emailconfirmed": 1,
-            "phone": "9873636363"
-            "phoneconfirmed": 1
-            "status": 1
-         }
-        ***
+            {
+                "id":2,
+                "timezone":3,
+                "password":"password1",
+                "email":"2@email.ru",
+                "phone":"+79211111112",
+                "status":1,
+                "eav_id":2,
+                "groups":"[1,2]"
+            }
       ],
       "settings":{
          "editable":1,
@@ -223,7 +215,7 @@
          "page":{
             "current_page":1,
             "per_page":100,
-            "total":0
+            "total":1
          },
          "removable":1,
          "sort":{
@@ -306,46 +298,46 @@
 
 ```
 {
-   "data":{
-      "tabs":[
-         {
-            "fields":[
-               {"name":"Nmae"},
-               {"patronymic":"Pat"},
-               {"surname":"Sur"},
-               {"birthday":"1231233"},
-               {"avatar":""},
-               {"country":""},
-               {"place":""},
-               {"status":""},
-               {"timezone":"-3"},
-               {"type":""}
-            ],
-            "label":"Основные"
-         },
-         {
-            "fields":[
-               {"email":""},
-               {"emailconfirmed":""},
-               {"phone":""},
-               {"phoneconfirmed":""}
-            ],
-            "label":"Контакты"
-         },
-         {
-            "fields":[
-                {"password":""},
-                {"newpassword":""},
-            ],
-            "label":"Пароль"
-         },
-         {
-            "fields":[
-               {"groups":[1,23,56]}
-            ],
-            "label":"Группы"
-         }
-      ]
+    "data":{
+        "tabs":[
+            {
+                "fields":[
+                   {"name":"имя_right"},
+                   {"patronymic":"отчество_right"},
+                   {"surname":"фамилия_right"},
+                   {"birthday":"2000-01-01 00:00:00"},
+                   {"avatar":"https://thispersondoesnotexist.com/image"},
+                   {"country":"Россия"},
+                   {"place":"place"},
+                   {"status":"1"},
+                   {"timezone":'-3'},
+                   {"type":'User'}
+               ],
+                "label":"Основные"
+            },
+            {
+                "fields":[
+                   {"email":"emailright\@email.ru"},
+                   {"emailconfirmed":1},
+                   {"phone":'+79212222222'},
+                   {"phoneconfirmed":1}
+               ],
+                "label":"Контакты"
+            },
+            {
+                "fields":[
+                    {"password":"password1"},
+                    {"newpassword":"password1"}
+               ],
+                "label":"Пароль"
+            },
+            {
+                "fields":[
+                   {"groups":"[1,2,3]" }
+               ],
+                "label":"Группы"
+            }
+       ]
    },
    "status":"ok"
 }
