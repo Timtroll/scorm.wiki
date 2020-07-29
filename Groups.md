@@ -124,24 +124,26 @@
 * ответ:
 
 ```
-"list": [
-    {
-        "label"    : "label1",
-        "id"       : 1,
-        "opened"   : 0,
-        "children" : [],
-        "component": "Groups",
-        "folder"   : 0,
-        "keywords" : "label1"
-    },
-    {
-        "label"    : "label2",
-        "id"       : 2,
-        "opened"   : 0,
-        "children" : [],
-        "component": "Groups",
-        "folder"   : 0,
-        "keywords" : "label2"
-    }
-],
-"status": "ok"
+{
+    "list": [
+        {
+            "label"    : "label1",
+            "id"       : 1,
+            "opened"   : 0,
+            "children" : [],
+            "component": "Groups",
+            "folder"   : 0,
+            "keywords" : "label1"
+        },
+        {
+            "label"    : "label2",
+            "id"       : 2,
+            "opened"   : 0,
+            "children" : [],
+            "component": "Groups",
+            "folder"   : 0,
+            "keywords" : "label2"
+        }
+    ],
+    "status": "ok"
+}
