@@ -136,13 +136,13 @@
             "keywords" : "label1"
         },
         {
-            "label"    : "label2",
+            "label"    : "label2 label2 label22 label2 label21",
             "id"       : 2,
             "opened"   : 0,
             "children" : [],
             "component": "Groups",
             "folder"   : 0,
-            "keywords" : "label2"
+            "keywords" : "label22 label2 label21"
         }
     ],
     "status": "ok"
