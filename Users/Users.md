@@ -199,14 +199,20 @@
    "list":{
       "body":[
             {
-                "id":2,
-                "timezone":'EAT',
-                "password":"password1",
-                "email":"2@email.ru",
-                "phone":"+79211111112",
-                "status":1,
-                "eav_id":2,
-                "groups":"[1,2]"
+                "id": 34,
+                "surname": "Шестаков",
+                "name": "Сергей",
+                "patronymic": "Петрович",
+                "place": "Москва",
+                "country": "RU",
+                "timezone": 3,
+                "birthday": 1597179600,
+                "status": 1,
+                "password": "password",
+                "avatar": 1556,
+                "email": "email@yu.ru",
+                "phone": 79338765643,
+                "groups": [3,4],
             }
       ],
       "settings":{
