@@ -7,3 +7,7 @@
 
 ## Запись Стрима
 [WebRTC JavaScript Library for Audio+Video+Screen+Canvas (2D+3D animation) Recording](https://github.com/muaz-khan/RecordRTC)
+
+
+## Статьи по теме
+[Top 5: Best Open Source WebRTC Media Server Projects](https://ourcodeworld.com/articles/read/1212/top-5-best-open-source-webrtc-media-server-projects)
