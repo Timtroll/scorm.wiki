@@ -62,8 +62,9 @@ WebSocket lesson command:
         interview_id => <interview_id>
     }
 ```
-1.ученик (начало опроса)
-    на сервер /interview/get
+1. ученик (начало опроса)
+       на сервер /interview/get
+
 ```javascript
     { 
         id => <interview_id>
