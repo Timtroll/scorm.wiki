@@ -20,7 +20,7 @@
   "current":  {
       "add":    "/discipline/add",    // разрешает добавлять предмет
       "edit":   "/discipline/edit",   // разрешает редактировать предмет
-      "remove": "/discipline/remove", // разрешает удалять предмет
+      "remove": "/discipline/delete", // разрешает удалять предмет
   }, 
   "child":  {
       "add":    "/theme/add",         // разрешает добавлять дочерние темы
