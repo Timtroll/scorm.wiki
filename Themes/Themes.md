@@ -18,6 +18,7 @@
 {
   "label":  "Темы",
   "current":  {
+      "route":  "/theme", 
       "add":    "/theme/add",    // роут для добавления темы
       "edit":   "/theme/edit",   // роут для редактирования темы
       "delete": "/theme/delete", // роут для удаления темы
