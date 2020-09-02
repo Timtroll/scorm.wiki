@@ -25,7 +25,7 @@ sudo apt-get -y update
 sudo apt-get install coturn
 ```
 
-This will install the coturn TURN project in your server, a free open source implementation of TURN and STUN server. Be sure to stop the service after installing the package with the following command, as it will be automatically started once the installation finishes:
+Перед тем, как редактировать настройки, остановите Coturn:
 
 ```batch
 systemctl stop coturn
@@ -33,7 +33,7 @@ systemctl stop coturn
 
 
 
-You will be able now to follow up the rest of the tutorial. For more information about the coturn project, be sure to visit [the official repository at Github](https://github.com/coturn/coturn) to check the documentation.
+Дополнительную информацию ы найдете [в официальной репе Github](https://github.com/coturn/coturn).
 
 ## Enable coturn
 
