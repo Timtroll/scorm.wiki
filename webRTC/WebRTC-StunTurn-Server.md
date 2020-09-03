@@ -31,46 +31,40 @@ sudo apt-get install coturn
 systemctl stop coturn
 ```
 
-
-
 Дополнительную информацию ы найдете [в официальной репе Github](https://github.com/coturn/coturn).
 
 ## Enable coturn
 
-After the installation, you will need to enable the TURN server in the configuration file of coturn. To do this, uncomment the `TURNSERVER_ENABLED` property in the `/etc/default/coturn` file. You can use nano to edit the file from the terminal:
+После установки вам нужно включить сервер TURN в конфигурационном файле coturn. Для этого раскомментируйте свойство `TURNSERVER_ENABLED` в файле `/etc/default/coturn`. Например так:
 
 ```batch
 nano /etc/default/coturn
 ```
 
-
-
-Be sure that the content of the file has the property uncommented, just like this:
+свойство должно выглядеть так:
 
 ```ini
 TURNSERVER_ENABLED=1
 ```
 
-
-
-Save the changes and proceed with the next step.
+Не забудьте сохранить изменения.
 
 ## Делаем бэкап настроек и создаем ноый конфиг файл
 
-Now that the turn server is enabled, you need to modify the configuration file according to your needs. Be sure to backup the original configuration file that lists all the possible options of coturn, in case you need to restore in other ocassion. You can use the following command to do that:
+Теперь, когда сервер включен, вам нужно изменить файл конфигурации в соответствии с вашими потребностями. Обязательно сделайте резервную копию исходного файла конфигурации, в котором перечислены все возможные варианты. Для этого используйте следующую команду :
 
 ```bash
 # Move the original turnserver configuration file to a backup in the same directory
 mv /etc/turnserver.conf /etc/turnserver.conf.original
 ```
 
-This will basically rename the file. Then, proceed to create the configuration file in the same directory:
+Теперь можно перейти к созданию файла конфигурации в том же каталоге:
 
 ```bash
 nano /etc/turnserver.conf
 ```
 
-And paste the following content on it:
+Вставьте в него такое содержимое:
 
 ```ini
 # /etc/turnserver.conf
@@ -126,49 +120,41 @@ proc-group=turnserver
 
 
 
-This basic configuration usually works for most of the needs, however in case that you need to configure something else, be sure to [visit the official docs of the configuration properties here](https://github.com/coturn/coturn/wiki/turnserver). Don't forget that in this case, we included a test user in the file to test the TURN server later, however you are free to remove it and create it later with `turnadmin`.
+Эта базовая конфигурация, которая покрывает для большинство потребностей, однако, если вам нужно настроить что-то еще, читайте [официальную документацию](https://github.com/coturn/coturn/wiki/turnserver). Не забывайте, что в этом случае мы включили в файл тестового пользователя, чтобы только протестировать сервер TURN, однако вы можете удалить его и создать позже с помощью `turnadmin`.
 
-Till this point, everything that we need to configure on our server should be done.
+## Делаем поддомены stun/turn в DNS записях вашего DNS менеджера
 
-## Делаем поддомена stun/turn в DNS записях вашего DNS менеджера
+Теперь создадим пару поддоменов для сервера, где будет работать STUN / TURN. Потребуется создать 2 новые A записи, назовет их turn и stun, и укажем внешний IP-адрес сервера:
 
-As we mentioned at the beginning of the article, you need to own some domain where the STUN/TURN server will be hosted. You will need to create 2 new A records using turn and stun as host respectively pointing to the public IP of your server:
+![Создание поддоменов STUN/TURN DNS записи на примере GoDaddy Domain](./dns.png)
 
-![Создание поддоменов STUN/TURN DNS записи в GoDaddy Domain](./dns.png)
-
-Our registrar is GoDaddy and they offer the DNS management system, so we created them easily with a form. After registering the subdomains and waiting the proper time so they can be found with a DNS lookup, you can proceed with the next step.
+После регистрации поддоменов и небольшого ожидания обновления DNS записей, можем перейти к следующему шагу..
 
 ## Создаем юзера с помощью turnadmin
 
-[Turnadmin](https://github.com/coturn/coturn/wiki/turnadmin) comes included in the default package of coturn, this application is a TURN relay administration tool that allows you to manage the users of your turn/stun server. Clients will need credentials in order to connect to your turn server, so you can register them like this:
+[Turnadmin](https://github.com/coturn/coturn/wiki/turnadmin) входит в стандартный пакет coturn, это приложение является инструментом администрирования TURN, который позволяет вам управлять пользователями вашего STUN / TURN сервера. Клиентам потребуются учетные данные для подключения к серверу, и поэтому вы можете зарегистрировать их следующим образом:
 
 ```batch
 sudo turnadmin -a -u USERNAME -r REALM -p PASSWORD
 ```
 
-
-
-For example, to create a test user i would run the following command (username brucewayne, realm freee.su and password 12345):
+Например, чтобы создать тестового пользователя, запустим следующую команду (имя пользователя brucewayne, домен freee.su и пароль 12345):
 
 ```batch
 sudo turnadmin -a -u brucewayne -r freee.su -p 12345
 ```
 
-
-
-Note that we created previously a single user on the `/etc/turnserver.conf` file with plain text setting the username as `guest` and password `somepassword`.
+Обратите внимание, что ранее мы создали одного пользователя в файле `/etc/turnserver.conf` с простым текстом, установив имя пользователя как `guest` с паролем `somepassword`.
 
 ## Запуск coturn сервера
 
-After creating the users and configuring coturn properly, you will be able to start the service so clients can connect to it. Proceed with the initialization of the service with the following command:
+После создания пользователей и правильной настройки coturn вы сможете запустить службу, чтобы клиенты могли подключиться к ней, запускаем сервис  помощью следующей команды:
 
 ```batch
 systemctl start coturn
 ```
 
-
-
-This will start the service of coturn in the server. You can check the status of the service with the following command:
+Статус сервиса смотрим так:
 
 ```batch
 systemctl status coturn
@@ -176,9 +162,7 @@ systemctl status coturn
 
 ## Проверка TURN/STUN сервера
 
-Fortunately, there's an awesome online tool that allows you to check the functionality of STUN/TURN servers. This tool is [Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/), a WebRTC page project that tests the trickle ICE functionality in a regular WebRTC implementation. It creates a PeerConnection with the specified ICEServers (which will contain the information of our recently implemented server), and then starts candidate gathering for a session with a single audio stream. As candidates are gathered, they are displayed in the text box below, along with an indication when candidate gathering is complete.
-
-To get started open the tool website in a new browser tab and start filling the ICE servers form. In the form you will need to provide the STUN or TURN URI respectively with the credentials (only for the TURN server) like this:
+Проверить работоспособность сервера сожно с помощью этого сервиса - [Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/). Этот инструмент представляет собой страницу WebRTC и тестирует функциональность STUN / TURN сервера в обычной реализации WebRTC. Страница создает PeerConnection с указанными ICEServers (который будет содержать информацию о нашем сервере), а затем начинает сбор кандидатов для сеанса с одним аудиопотоком. По мере сбора кандидатов они отображаются в текстовом поле ниже вместе с указанием, когда сбор кандидатов завершен.
 
 ```bash
 stun:stun.freee.su:5349
@@ -186,13 +170,11 @@ stun:stun.freee.su:5349
 turn:turn.freee.su:5349
 ```
 
-
-
-As you can see the URI's follow the pattern of the `protocol:domain:port`. The form would be filled like this:
+URI заполняем согласно шаблона `protocol: domain: port`, т.е - форма будет заполнена так:
 
 ![Stun/Turn server test Trickle ICE WebRTC](./ice1.png)
 
-Then on the bottom of the page in the ICE options, run the test pressing the Gather candidates button:
+Затем в нижней части страницы запустите тест, нажав кнопку «Gather candidates»:
 
 ![Test TURN/STUN server online](./ice2.png)
 
