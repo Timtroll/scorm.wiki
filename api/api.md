@@ -22,7 +22,7 @@
 
 
 
-#### Method POST `/api/channel` - выход из системы, поля не передаются (удаляется кука sessions)
+#### Method POST `/api/channel` 
 
 **запрос:**
 

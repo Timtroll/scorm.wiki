@@ -18,7 +18,7 @@
 | InputCode | Редактор кода |
 | InputFile | Загрузка файлов |
 
-# NavTree - Навигационное Дерево
+# NavTree - навигационное дерево
 JSON дерева - [NavTree.json](https://github.com/Timtroll/scorm/blob/master/lib/Freee/Mock/navTree.json)
 
 ## Структура данных
