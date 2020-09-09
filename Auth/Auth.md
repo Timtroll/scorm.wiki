@@ -14,7 +14,7 @@
 ```javascript
 {
     "data":{
-		"token":"82b023eadac2c025f136053079a74580c6ff0127703b19984b39a1aa022b6fe6",
+	"token":"82b023eadac2c025f136053079a74580c6ff0127703b19984b39a1aa022b6fe6",
         "profile": {
       		"id": 1,
       		"login": "admin",
@@ -38,32 +38,32 @@
 
 ```
 {
-	"config": {
-		"wssWebRTC"   = "https://scorm-rtc-multi-server.herokuapp.com:443/",
-		"wssEvent"    = "wss://freee.su/api/channel",
-		"stunServer"  = "stun:stun.freee.su:5349",
-		"turnServer"  = {
-      "urls":       "turn:turn.freee.su:5349",
-      "credential": "12345",
-      "username":   "brucewayne"
+    "config": {
+        "wssWebRTC"   = "https://scorm-rtc-multi-server.herokuapp.com:443/",
+        "wssEvent"    = "wss://freee.su/api/channel",
+        "stunServer"  = "stun:stun.freee.su:5349",
+        "turnServer"  = {
+            "urls":       "turn:turn.freee.su:5349",
+            "credential": "12345",
+            "username":   "brucewayne"
+        }
+    },
+    "profile": {
+        "id": 34,
+        "surname": "Шестаков",
+        "name": "Сергей",
+        "patronymic": "Петрович",
+        "place": "Москва",
+        "country": "RU",
+        "timezone": 3,
+        "birthday": ,
+        "status": 1,
+        "avatar": "https://freee.su/images/ava.jpg",
+        "email": "email@yu.ru",
+        "phone": 79338765643,
+        "role": "student",
+        "groups": [3,4]
     }
-	},
-	"profile": {
-		"id": 				34,
-    "surname": 		"Шестаков",
-    "name": 			"Сергей",
-    "patronymic": "Петрович",
-    "place": 			"Москва",
-    "country": 		"RU",
-    "timezone": 	3,
-    "birthday": 	1597179600,
-    "status": 		1,
-    "avatar": 		"https://freee.su/images/ava.jpg",
-    "email": 			"email@yu.ru",
-    "phone": 			79338765643,
-    "role":				"student",
-    "groups": 		[3,4]
-	}
 }
 ```
 
