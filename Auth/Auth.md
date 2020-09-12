@@ -14,11 +14,20 @@
 ```javascript
 {
     "data":{
-	"token":"82b023eadac2c025f136053079a74580c6ff0127703b19984b39a1aa022b6fe6",
+		"token":"82b023eadac2c025f136053079a74580c6ff0127703b19984b39a1aa022b6fe6",
         "profile": {
-      		"id": 1,
-      		"login": "admin",
-      		"permission": 0,
+            "eav_id":        4,
+            "email":         "admin@admin",
+            "expires":       1599856675,
+            "groups":        "[ 1 ]",
+            "id":            1,
+            "login":         "admin",
+            "phone":         undef,
+            "publish":       1,
+            "time_access":   "2020-09-11 02:33:27.102561+03",
+            "time_create":   "2020-09-11 02:33:27.102561+03",
+            "time_update":   "2020-09-11 02:33:27.102561+03",
+            "timezone":      3
     	}
    },
     "status":"ok"
