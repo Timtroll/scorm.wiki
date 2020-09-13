@@ -100,8 +100,7 @@
 * ответ:
 
 ```
-{"data": 
-    {
+{ "data": {
         "id": 2,
         "parent": 0,
         "folder": 1,
@@ -117,7 +116,7 @@
                     {"route": "/course"},
                     {"type": ""},
                     {"status": 1},
-
+					{"attachment": [345,577,643]}
                 ],
             },
             {

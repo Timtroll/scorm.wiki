@@ -21,10 +21,10 @@
       "route":  "/discipline",      
       "add":    "/discipline/add",    // разрешает добавлять предмет
       "edit":   "/discipline/edit",   // разрешает редактировать предмет
-      "delete": "/discipline/delete", // разрешает удалять предмет
+      "delete": "/discipline/delete"  // разрешает удалять предмет
   }, 
   "child":  {
-      "add":    "/theme/add",         // разрешает добавлять дочерние темы
+      "add":    "/theme/add"          // разрешает добавлять дочерние темы
   },
   "list":   [
     {
@@ -99,8 +99,7 @@
 * ответ:
 
 ```
-{"data": 
-    {
+{ "data": {
         "id": 2,
         "parent": 0,
         "folder": 1,
@@ -116,7 +115,7 @@
                     {"route": "/discipline"},
                     {"type": ""},
                     {"status": 1},
-
+					{"attachment": [345,577,643]}
                 ],
             },
             {
