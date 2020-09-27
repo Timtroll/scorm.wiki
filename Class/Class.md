@@ -1,6 +1,6 @@
 # Урок
 
-#### Method POST `/lesson_users/lesson_users` - Список учителя и учеников класса
+#### Method POST `/lesson/lesson_users` - Список учителя и учеников класса
 
 **запрос:**
 
