@@ -1,1 +1,1 @@
-Обучающая система. В основе создания - соглашение Tin Can (https://timtroll.github.io/xAPI-SpecRu/)
+Обучающая система. По мотивам соглашения Tin Can (https://timtroll.github.io/xAPI-SpecRu/)
