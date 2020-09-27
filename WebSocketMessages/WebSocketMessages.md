@@ -1,6 +1,9 @@
-Протокол сообщений между интерфейсами Webrtc (учитель-ученик)
+[TOC]
 
-/messages/
+# Протокол сообщений между интерфейсами Webrtc (учитель-ученик)
+
+
+#### /messages/
 ```javascript
 [
     {
@@ -19,7 +22,7 @@
 ]
 ```
 
-WebSocket lesson command:
+#### WebSocket lesson command:
 показ экрана
 ```javascript
 {
@@ -35,7 +38,7 @@ WebSocket lesson command:
 }
 ````
 ---------------------
-оценка юзера
+#### оценка юзера
 /set_ball
 ```javascript
 {
@@ -52,7 +55,7 @@ WebSocket lesson command:
 }
 ```
 ---------------------
-опрос
+#### опрос
 ```javascript
 1. учитель (начало опроса)
     WS
@@ -62,7 +65,7 @@ WebSocket lesson command:
         interview_id => <interview_id>
     }
 ```
-1. ученик (начало опроса)
+#####  ученик (начало опроса)
        на сервер /interview/get
 
 ```javascript
@@ -70,7 +73,7 @@ WebSocket lesson command:
         id => <interview_id>
     }
 ```
-2. ученик (середина опроса)
+#####  ученик (середина опроса)
     на сервер /interview/answer
 ```javascript
     { 
@@ -80,7 +83,7 @@ WebSocket lesson command:
     }
 ```
 
-3. учитель (конец опроса)
+#####  учитель (конец опроса)
     WS
 ```javascript
     { 
@@ -89,7 +92,7 @@ WebSocket lesson command:
         interview_id => <interview_id>
     }
 ```
-3. ученик (конец опроса) автоматом
+#####  ученик (конец опроса) автоматом
     на сервер /interview/answer
 ```javascript
     { 
@@ -99,7 +102,7 @@ WebSocket lesson command:
     }
 ```
 
-4. учитель (публикация опроса)
+#####  учитель (публикация опроса)
     WS
 ```javascript
     { 
@@ -108,7 +111,7 @@ WebSocket lesson command:
         interview_id => <interview_id>
     }
 ```
-4. ученик (конец опроса) автоматом
+#####  ученик (конец опроса) автоматом
     на сервер /interview/result
 ```javascript
     { 
@@ -126,7 +129,7 @@ WebSocket lesson command:
     }
 ```
 
-5. учитель (коррекция оценки)
+#####  учитель (коррекция оценки)
     на сервер /interview/edit
 ```javascript    { 
         interview_id => <interview_id>,
