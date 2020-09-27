@@ -1,35 +1,18 @@
 # Урок
 
-#### Method POST `/lesson/lesson_users` - Список учителя и учеников класса
+#### Method POST `/class/users` - Список учеников класса
 
 **запрос:**
 
 | Поле | Тип | Описание | Значение |
 |---|---|---|---|
-| uid | UID | ID урока | UID |
+| id | int4 | ID класса | только цифры |
 
 **ответ:**
 
 ```json
 {
    "list": [
-   		//// УЧИТЕЛЬ ////
-   		{
-        "id": 34,
-        "surname": "Шестаков",
-        "name": "Сергей",
-        "patronymic": "Петрович",
-        "place": "Москва",
-        "timezone": 3,
-        "status": 1,
-        "avatar": 1556,
-        "email": "email@yu.ru",
-        "phone": 79338765643,
-        "groups": [3,1], 
-        "role": "teacher"
-      },
-      
-      //// УЧЕНИКИ ////
       {
         "id": 35,
         "surname": "Шестаков",
