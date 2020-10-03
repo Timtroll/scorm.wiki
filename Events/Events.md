@@ -149,7 +149,7 @@
 
 # Урок
 
-#### Method POST `/events/lesson_users` - Список учителя и учеников класса в уроке
+#### Method POST `/events/event_users` - Список учителя и учеников класса в уроке
 
 **запрос:**
 
@@ -195,6 +195,13 @@
       },
       ***
   ],
+  "meta": {
+    "discipline": "История",
+    "theme": "Азия и Африка в XVIII в.",
+    "lesson": "Итоговый урок по теме «Азия и Африка в XVIII в.»",
+    "lessonNumber": 28,
+    "grade": 8
+  },
   "status": "ok"
 }
 
