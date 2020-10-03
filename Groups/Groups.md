@@ -59,7 +59,10 @@
 * ответ:
 
 ```
-
+{
+  "status": "ok",
+  "id": 22
+}
 
 {
   "status": "fail",
@@ -127,7 +130,7 @@
 | Поле | Тип | Описание | Значение |
 |---|---|---|---|
 | id | int4 | ID группы | Только цифры > 0 |
-| fieldname | varchar | Название поля | required или readonly или status |
+| fieldname | varchar | Название поля | status |
 | value | int4 | Новое значение поля | 1 или 0 |
 
 * ответ:
