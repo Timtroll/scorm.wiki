@@ -149,7 +149,7 @@
 
 # Урок
 
-#### Method POST `/events/event_users` - Список учителя и учеников класса в уроке
+#### Method POST `/events/lesson_users` - Список учителя и учеников класса в уроке
 
 **запрос:**
 
@@ -161,24 +161,20 @@
 
 ```json
 {
-   "list": [
-   		//// УЧИТЕЛЬ ////
-   		{
-        "id": 34,
-        "surname": "Шестаков",
-        "name": "Сергей",
-        "patronymic": "Петрович",
-        "place": "Москва",
-        "timezone": 3,
-        "status": 1,
-        "avatar": 1556,
-        "email": "email@yu.ru",
-        "phone": 79338765643,
-        "groups": [3], 
-        "role": "teacher"
-      },
-      
-      //// УЧЕНИКИ ////
+   "teacher":{
+       "id": 34,
+       "surname": "Шестаков",
+       "name": "Сергей",
+       "patronymic": "Петрович",
+       "place": "Москва",
+       "timezone": 3,
+       "status": 1,
+       "avatar": 1556,
+       "email": "email@yu.ru",
+       "phone": 79338765643,
+       "groups": [3], 
+   },
+   "students": [
       {
         "id": 35,
         "surname": "Шестаков",
@@ -191,16 +187,15 @@
         "email": "email@yu.ru",
         "phone": 79338765643,
         "groups": [4], 
-        "role": "student"
       },
       ***
   ],
   "meta": {
+    "desciption": "описание урока",
     "discipline": "История",
     "theme": "Азия и Африка в XVIII в.",
     "lesson": "Итоговый урок по теме «Азия и Африка в XVIII в.»",
-    "lessonNumber": 28,
-    "grade": 8
+    "grade": 8			// класс (типа 8-а)
   },
   "status": "ok"
 }
