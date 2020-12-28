@@ -238,7 +238,8 @@
 ```
 {
   "status": "ok",
-  "id": 22
+  "stream_id": 22,
+  "user_id": 22
 }
 
 {
