@@ -22,7 +22,7 @@
             "eav_id":        4,
             "email":         "admin@admin",
             "expires":       1599856675,
-            "groups":        "[ 1 ]",
+            "groups":        [ 1 ],
             "id":            1,
             "login":         "admin",
             "phone":         undef,
