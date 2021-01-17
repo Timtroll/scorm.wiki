@@ -29,15 +29,15 @@
 }
 ```
 
-#### Method POST `/routes/toggle` - Поменять статус роута
+#### Method POST `/routes/toggle` - Поменять права на доступ к роуту (add/edit/delete/list/status)
 
 ##### запрос:
 
 | Поле | Тип | Описание | Значение |
 |---|---|---|---|
 | id | text | Id роута | До 9 цифр, обязательно |
-| fieldname text | Название поля | status, обязательно |
-| status | text | Активность роута | 0 или 1, обязательное поле |
+| fieldname | Название поля | обязательно |add/edit/delete/list/status|
+| value | text | Активность роута | 0 или 1, обязательное поле |
 
 ##### ответ:
 
